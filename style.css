@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top, #1a1a2e, #000);
+  overflow: hidden;
+  font-family: 'Courier New', monospace;
+  color: #fff;
+}
+
+.container {
+  height: 100vh;
+  width: 100%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.text {
+  font-size: 1.4rem;
+  min-height: 120px;
+  margin-bottom: 20px;
+}
+
+.photo {
+  width: 80%;
+  max-width: 280px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255,105,180,0.6);
+  margin-bottom: 15px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Pétalos */
+.petal {
+  position: absolute;
+  color: pink;
+  animation: fall linear infinite;
+}
+
+.counter {
+  font-size: 0.95rem;
+  margin-top: 10px;
+  color: #ffb6c1;
+  opacity: 0.85;
+}
+
+
+@keyframes fall {
+  from {
+    transform: translateY(-10vh);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
